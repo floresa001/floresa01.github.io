@@ -1,1 +1,1 @@
-#Feature2:  by Angel Flores
+#Feature2: Password Strength Tier by Angel Flores
