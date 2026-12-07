@@ -1,1 +1,0 @@
-#feature2: Password Generator & Copy by Hua Hsien Chen
