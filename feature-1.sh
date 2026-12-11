@@ -25,9 +25,6 @@ do
             validate_password "$password"
             calculate_strength "$password_score"
 
-            source ./pattern_checker.sh "$password"
-            source ./password_feedback.sh
-
             unset password
             ;;
 
