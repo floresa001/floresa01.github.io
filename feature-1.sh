@@ -1,6 +1,9 @@
 #!/bin/bash
 #Feature-1: Main Menu and User Input by Talha
 
+source ./password_validator.sh
+source ./strength_calculator.sh
+
 while true
 do
     echo "=============================="
@@ -19,10 +22,11 @@ do
             echo
             echo
 
-            bash password_validator.sh "$password"
-            bash strength_calculator.sh "$password"
-            bash pattern_checker.sh "$password"
-            bash password_feedback.sh "$password"
+            validate_password "$password"
+            calculate_strength "$password_score"
+
+            source ./pattern_checker.sh "$password"
+            source ./password_feedback.sh
 
             unset password
             ;;
