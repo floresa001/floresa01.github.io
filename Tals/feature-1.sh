@@ -1,9 +1,6 @@
 #!/bin/bash
 #Feature-1: Main Menu and User Input by Talha
 
-source ./password_validator.sh
-source ./strength_calculator.sh
-
 while true
 do
     echo "=============================="
@@ -18,18 +15,21 @@ do
 
     case $choice in
         1)
-            read -s -p "Enter a password: " password
+            read -p "Enter a password: " password
             echo
             echo
 
             validate_password "$password"
             calculate_strength "$password_score"
 
+            source Hua/feature2.sh
+            source Hua/feature1.sh
+
             unset password
             ;;
 
         2)
-            bash password_generator.sh
+            bash Tals/feature2.sh
             ;;
 
         3)
