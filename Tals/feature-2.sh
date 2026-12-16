@@ -9,12 +9,21 @@ generate_password() {
         if [[ "$password" =~ [A-Z] ]] &&
            [[ "$password" =~ [a-z] ]] &&
            [[ "$password" =~ [0-9] ]] &&
-           [[ "$password" =~ [\!\@\#\$\%\^\&\*\(\)_\+\-\=] ]]
+           [[ "$password" =~ [[:punct:]] ]]
         then
             break
         fi
     done
 
+    clear
+
+    cols=$(tput cols)
+    lines=$(tput lines)
+
+    row=$(( (lines - 1) / 2 ))
+    col=$(( (cols - 30) / 2 ))
+
+    tput cup "$row" "$col"
     echo "Generated Password: $password"
 }
 
