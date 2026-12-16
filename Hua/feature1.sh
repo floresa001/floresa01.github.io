@@ -6,31 +6,31 @@ echo "===== Password Improvement Suggestions ====="
 # Check password length
 if [ "${#password}" -lt 8 ]
 then
-echo "- Please enter at least 8 characters."
+echo "- Please enter at least 8 character."
 fi
 
 # Check uppercase letters
 if ! echo "$password" | grep -q "[A-Z]"
 then
-echo "- Enter at least 1 uppercase letters."
+echo "- Enter at least 1 uppercase letter."
 fi
 
 # Check lowercase letters
 if ! echo "$password" | grep -q "[a-z]"
 then
-echo "- Enter at least 1 lowercase letters."
+echo "- Enter at least 1 lowercase letter."
 fi
 
 # Check numbers
 if ! echo "$password" | grep -q "[0-9]"
 then
-echo "- Enter at least 1 numbers."
+echo "- Enter at least 1 number."
 fi
 
 # Check special characters
 if ! echo "$password" | grep -q "[[:punct:]]"
 then
-echo "- Enter at least 1 special characters."
+echo "- Enter at least 1 special character."
 fi
 
 # Common and predictable password feedback
@@ -69,5 +69,5 @@ if [ "$common" -eq 0 ] &&
 then
 echo "Your password meets all security requirements. No improvements are needed."
 else
-echo "Please enter a long, unique, and unpredictable password."
+echo "Please update your password base on the suggestions."
 fi
